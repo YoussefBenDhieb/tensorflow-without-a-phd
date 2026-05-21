@@ -1,0 +1,61 @@
+Loading CIFAR-100...
+Loading cache: /tmp/cifar100/cache/cifar100_fastai.npz
+  train (50000, 32, 32, 3), test (10000, 32, 32, 3)
+
+[A] raw-pixels-ridge
+  lam=     1  D= 3072  train=51.49  test=12.06  top5=27.56
+  lam=    10  D= 3072  train=49.94  test=12.20  top5=28.88
+  lam=   100  D= 3072  train=44.70  test=13.24  top5=30.59
+  lam=  1000  D= 3072  train=35.92  test=14.21  top5=33.44
+
+[B] orl-invariant-readout  (sweep over R, T, K)
+  [feats train R=8 T=32 K=8] 1.7s
+  [feats test  R=8 T=32 K=8] 0.3s
+    small R= 8 T= 32 K= 8  lam=   0.1  D=  192  train=16.00  test=13.62  top5=35.19
+    small R= 8 T= 32 K= 8  lam=     1  D=  192  train=15.99  test=13.61  top5=35.18
+    small R= 8 T= 32 K= 8  lam=    10  D=  192  train=15.98  test=13.58  top5=35.16
+    small R= 8 T= 32 K= 8  lam=   100  D=  192  train=15.88  test=13.55  top5=35.20
+  [feats train R=12 T=48 K=12] 2.3s
+  [feats test  R=12 T=48 K=12] 0.4s
+      med R=12 T= 48 K=12  lam=   0.1  D=  432  train=20.01  test=14.11  top5=34.91
+      med R=12 T= 48 K=12  lam=     1  D=  432  train=20.00  test=14.13  top5=34.91
+      med R=12 T= 48 K=12  lam=    10  D=  432  train=19.99  test=14.20  top5=34.83
+      med R=12 T= 48 K=12  lam=   100  D=  432  train=19.84  test=14.24  top5=34.98
+  [feats train R=14 T=64 K=14] 4.4s
+  [feats test  R=14 T=64 K=14] 0.6s
+  default R=14 T= 64 K=14  lam=   0.1  D=  588  train=22.36  test=14.33  top5=35.08
+  default R=14 T= 64 K=14  lam=     1  D=  588  train=22.33  test=14.33  top5=35.06
+  default R=14 T= 64 K=14  lam=    10  D=  588  train=22.26  test=14.27  top5=35.09
+  default R=14 T= 64 K=14  lam=   100  D=  588  train=22.02  test=14.42  top5=35.15
+  [feats train R=16 T=96 K=16] 8.1s
+  [feats test  R=16 T=96 K=16] 0.9s
+    large R=16 T= 96 K=16  lam=   0.1  D=  768  train=25.10  test=14.44  top5=34.74
+    large R=16 T= 96 K=16  lam=     1  D=  768  train=25.01  test=14.42  top5=34.87
+    large R=16 T= 96 K=16  lam=    10  D=  768  train=24.90  test=14.49  top5=34.86
+    large R=16 T= 96 K=16  lam=   100  D=  768  train=24.58  test=14.55  top5=35.11
+  [feats train R=20 T=128 K=20] 13.3s
+  [feats test  R=20 T=128 K=20] 1.3s
+   xlarge R=20 T=128 K=20  lam=   0.1  D= 1200  train=31.39  test=13.69  top5=33.29
+   xlarge R=20 T=128 K=20  lam=     1  D= 1200  train=31.20  test=13.83  top5=33.37
+   xlarge R=20 T=128 K=20  lam=    10  D= 1200  train=31.11  test=13.88  top5=33.39
+   xlarge R=20 T=128 K=20  lam=   100  D= 1200  train=30.43  test=14.09  top5=34.04
+
+  [B best] R=16 T=96 K=16 lam=100.0  test=14.55%
+
+[C] orl-with-phases  (R=14, T=64, K=14)
+  [feats train] 3.3s
+  [feats test ] 0.6s
+  lam=   0.1  D= 1176  train=27.89  test=13.31  top5=31.49
+  lam=     1  D= 1176  train=27.86  test=13.29  top5=31.47
+  lam=    10  D= 1176  train=27.60  test=13.52  top5=31.60
+  lam=   100  D= 1176  train=26.64  test=13.75  top5=32.01
+
+[D] orl-bispectral  (R=14, T=64, K=14, ring_pair_step=2)
+  [feats train] 3.7s
+  [feats test ] 0.7s
+  lam=   0.1  D= 1092  train=28.40  test=15.85  top5=37.28
+  lam=     1  D= 1092  train=28.33  test=15.89  top5=37.31
+  lam=    10  D= 1092  train=28.17  test=15.92  top5=37.55
+  lam=   100  D= 1092  train=27.54  test=16.01  top5=37.68
+
+Wrote 32 rows to /home/user/tensorflow-without-a-phd/orl-cifar100/results.json

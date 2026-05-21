@@ -1,0 +1,338 @@
+[
+  {
+    "train_acc": 0.5149,
+    "test_acc": 0.1206,
+    "test_top5": 0.2756,
+    "D": 3072,
+    "lam": 1.0,
+    "model": "A_raw_pixels"
+  },
+  {
+    "train_acc": 0.4994,
+    "test_acc": 0.122,
+    "test_top5": 0.2888,
+    "D": 3072,
+    "lam": 10.0,
+    "model": "A_raw_pixels"
+  },
+  {
+    "train_acc": 0.447,
+    "test_acc": 0.1324,
+    "test_top5": 0.3059,
+    "D": 3072,
+    "lam": 100.0,
+    "model": "A_raw_pixels"
+  },
+  {
+    "train_acc": 0.3592,
+    "test_acc": 0.1421,
+    "test_top5": 0.3344,
+    "D": 3072,
+    "lam": 1000.0,
+    "model": "A_raw_pixels"
+  },
+  {
+    "train_acc": 0.15996,
+    "test_acc": 0.1362,
+    "test_top5": 0.3519,
+    "D": 192,
+    "lam": 0.1,
+    "model": "B_orl_invariant",
+    "R": 8,
+    "T": 32,
+    "K": 8,
+    "tag": "small"
+  },
+  {
+    "train_acc": 0.1599,
+    "test_acc": 0.1361,
+    "test_top5": 0.3518,
+    "D": 192,
+    "lam": 1.0,
+    "model": "B_orl_invariant",
+    "R": 8,
+    "T": 32,
+    "K": 8,
+    "tag": "small"
+  },
+  {
+    "train_acc": 0.15984,
+    "test_acc": 0.1358,
+    "test_top5": 0.3516,
+    "D": 192,
+    "lam": 10.0,
+    "model": "B_orl_invariant",
+    "R": 8,
+    "T": 32,
+    "K": 8,
+    "tag": "small"
+  },
+  {
+    "train_acc": 0.15876,
+    "test_acc": 0.1355,
+    "test_top5": 0.352,
+    "D": 192,
+    "lam": 100.0,
+    "model": "B_orl_invariant",
+    "R": 8,
+    "T": 32,
+    "K": 8,
+    "tag": "small"
+  },
+  {
+    "train_acc": 0.20006,
+    "test_acc": 0.1411,
+    "test_top5": 0.3491,
+    "D": 432,
+    "lam": 0.1,
+    "model": "B_orl_invariant",
+    "R": 12,
+    "T": 48,
+    "K": 12,
+    "tag": "med"
+  },
+  {
+    "train_acc": 0.20004,
+    "test_acc": 0.1413,
+    "test_top5": 0.3491,
+    "D": 432,
+    "lam": 1.0,
+    "model": "B_orl_invariant",
+    "R": 12,
+    "T": 48,
+    "K": 12,
+    "tag": "med"
+  },
+  {
+    "train_acc": 0.1999,
+    "test_acc": 0.142,
+    "test_top5": 0.3483,
+    "D": 432,
+    "lam": 10.0,
+    "model": "B_orl_invariant",
+    "R": 12,
+    "T": 48,
+    "K": 12,
+    "tag": "med"
+  },
+  {
+    "train_acc": 0.19836,
+    "test_acc": 0.1424,
+    "test_top5": 0.3498,
+    "D": 432,
+    "lam": 100.0,
+    "model": "B_orl_invariant",
+    "R": 12,
+    "T": 48,
+    "K": 12,
+    "tag": "med"
+  },
+  {
+    "train_acc": 0.22364,
+    "test_acc": 0.1433,
+    "test_top5": 0.3508,
+    "D": 588,
+    "lam": 0.1,
+    "model": "B_orl_invariant",
+    "R": 14,
+    "T": 64,
+    "K": 14,
+    "tag": "default"
+  },
+  {
+    "train_acc": 0.22328,
+    "test_acc": 0.1433,
+    "test_top5": 0.3506,
+    "D": 588,
+    "lam": 1.0,
+    "model": "B_orl_invariant",
+    "R": 14,
+    "T": 64,
+    "K": 14,
+    "tag": "default"
+  },
+  {
+    "train_acc": 0.22262,
+    "test_acc": 0.1427,
+    "test_top5": 0.3509,
+    "D": 588,
+    "lam": 10.0,
+    "model": "B_orl_invariant",
+    "R": 14,
+    "T": 64,
+    "K": 14,
+    "tag": "default"
+  },
+  {
+    "train_acc": 0.22016,
+    "test_acc": 0.1442,
+    "test_top5": 0.3515,
+    "D": 588,
+    "lam": 100.0,
+    "model": "B_orl_invariant",
+    "R": 14,
+    "T": 64,
+    "K": 14,
+    "tag": "default"
+  },
+  {
+    "train_acc": 0.25098,
+    "test_acc": 0.1444,
+    "test_top5": 0.3474,
+    "D": 768,
+    "lam": 0.1,
+    "model": "B_orl_invariant",
+    "R": 16,
+    "T": 96,
+    "K": 16,
+    "tag": "large"
+  },
+  {
+    "train_acc": 0.25006,
+    "test_acc": 0.1442,
+    "test_top5": 0.3487,
+    "D": 768,
+    "lam": 1.0,
+    "model": "B_orl_invariant",
+    "R": 16,
+    "T": 96,
+    "K": 16,
+    "tag": "large"
+  },
+  {
+    "train_acc": 0.24904,
+    "test_acc": 0.1449,
+    "test_top5": 0.3486,
+    "D": 768,
+    "lam": 10.0,
+    "model": "B_orl_invariant",
+    "R": 16,
+    "T": 96,
+    "K": 16,
+    "tag": "large"
+  },
+  {
+    "train_acc": 0.2458,
+    "test_acc": 0.1455,
+    "test_top5": 0.3511,
+    "D": 768,
+    "lam": 100.0,
+    "model": "B_orl_invariant",
+    "R": 16,
+    "T": 96,
+    "K": 16,
+    "tag": "large"
+  },
+  {
+    "train_acc": 0.31388,
+    "test_acc": 0.1369,
+    "test_top5": 0.3329,
+    "D": 1200,
+    "lam": 0.1,
+    "model": "B_orl_invariant",
+    "R": 20,
+    "T": 128,
+    "K": 20,
+    "tag": "xlarge"
+  },
+  {
+    "train_acc": 0.31202,
+    "test_acc": 0.1383,
+    "test_top5": 0.3337,
+    "D": 1200,
+    "lam": 1.0,
+    "model": "B_orl_invariant",
+    "R": 20,
+    "T": 128,
+    "K": 20,
+    "tag": "xlarge"
+  },
+  {
+    "train_acc": 0.3111,
+    "test_acc": 0.1388,
+    "test_top5": 0.3339,
+    "D": 1200,
+    "lam": 10.0,
+    "model": "B_orl_invariant",
+    "R": 20,
+    "T": 128,
+    "K": 20,
+    "tag": "xlarge"
+  },
+  {
+    "train_acc": 0.3043,
+    "test_acc": 0.1409,
+    "test_top5": 0.3404,
+    "D": 1200,
+    "lam": 100.0,
+    "model": "B_orl_invariant",
+    "R": 20,
+    "T": 128,
+    "K": 20,
+    "tag": "xlarge"
+  },
+  {
+    "train_acc": 0.27886,
+    "test_acc": 0.1331,
+    "test_top5": 0.3149,
+    "D": 1176,
+    "lam": 0.1,
+    "model": "C_orl_with_phases"
+  },
+  {
+    "train_acc": 0.27862,
+    "test_acc": 0.1329,
+    "test_top5": 0.3147,
+    "D": 1176,
+    "lam": 1.0,
+    "model": "C_orl_with_phases"
+  },
+  {
+    "train_acc": 0.27604,
+    "test_acc": 0.1352,
+    "test_top5": 0.316,
+    "D": 1176,
+    "lam": 10.0,
+    "model": "C_orl_with_phases"
+  },
+  {
+    "train_acc": 0.26642,
+    "test_acc": 0.1375,
+    "test_top5": 0.3201,
+    "D": 1176,
+    "lam": 100.0,
+    "model": "C_orl_with_phases"
+  },
+  {
+    "train_acc": 0.28396,
+    "test_acc": 0.1585,
+    "test_top5": 0.3728,
+    "D": 1092,
+    "lam": 0.1,
+    "model": "D_orl_bispectral"
+  },
+  {
+    "train_acc": 0.28334,
+    "test_acc": 0.1589,
+    "test_top5": 0.3731,
+    "D": 1092,
+    "lam": 1.0,
+    "model": "D_orl_bispectral"
+  },
+  {
+    "train_acc": 0.28174,
+    "test_acc": 0.1592,
+    "test_top5": 0.3755,
+    "D": 1092,
+    "lam": 10.0,
+    "model": "D_orl_bispectral"
+  },
+  {
+    "train_acc": 0.2754,
+    "test_acc": 0.1601,
+    "test_top5": 0.3768,
+    "D": 1092,
+    "lam": 100.0,
+    "model": "D_orl_bispectral"
+  }
+]
